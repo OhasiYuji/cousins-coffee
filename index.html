@@ -27,7 +27,7 @@ input::placeholder{color:#8a7663}
 .pr-bg{position:absolute;inset:-4%;background:linear-gradient(180deg,rgba(15,9,6,.9),rgba(15,9,6,.45) 45%,rgba(15,9,6,.96)),url(scene.jpg) center/cover;opacity:var(--bgo,0);transform:scale(calc(1.12 - var(--bgo,0)*.12))}
 .pr-glow{position:absolute;left:50%;top:55%;width:90vh;height:90vh;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(201,154,98,.2),transparent 60%);opacity:var(--gl,0)}
 .pr-kicker{position:absolute;top:8vh;left:0;right:0;text-align:center;margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:26px;color:#c99a62;opacity:var(--ko,1);z-index:4}
-.pr-bag{position:absolute;left:50%;top:57%;height:min(76vh,760px);aspect-ratio:534 / 974;transform:translate(-50%,-50%) scale(var(--sx2,1),var(--sy2,1)) rotate(var(--rt,0deg));transform-origin:50% 100%;z-index:2}
+.pr-bag{position:absolute;left:50%;top:55%;height:min(70vh,720px);aspect-ratio:534 / 974;transform:translate(-50%,-50%) scale(var(--sx2,1),var(--sy2,1)) rotate(var(--rt,0deg));transform-origin:50% 100%;z-index:2}
 .pr-ghost,.pr-fill,.pr-shine{position:absolute;inset:0;background:url(bag.webp) center/100% 100% no-repeat}
 .pr-ghost{filter:brightness(.2) saturate(.3);opacity:var(--go,0)}
 .pr-fill{filter:drop-shadow(0 44px 54px rgba(0,0,0,.6));-webkit-mask:linear-gradient(to top,#000 calc(var(--lv,0%) - 6%),transparent calc(var(--lv,0%) + 2%));mask:linear-gradient(to top,#000 calc(var(--lv,0%) - 6%),transparent calc(var(--lv,0%) + 2%))}
@@ -301,7 +301,7 @@ input::placeholder{color:#8a7663}
     st.style.setProperty('--co',seg(p,.88,.98).toFixed(3));
     // posições na tela
     var br=bag.getBoundingClientRect(),sr=st.getBoundingClientRect();
-    var cx=br.left-sr.left+br.width/2, mouth=br.top-sr.top+br.height*.035, bw=br.width, base=Math.max(14,bw*.075);
+    var cx=br.left-sr.left+br.width/2, mouth=br.top-sr.top+br.height*.035, bw=br.width, base=Math.max(16,bw*.1);
     ctx.clearRect(0,0,W,H);
     // grão herói: cai devagar, grande, e entra no pacote
     var h=seg(p,.04,.22);
