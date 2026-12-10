@@ -22,7 +22,26 @@ input::placeholder{color:#8a7663}
 .ul{border-bottom:1px solid currentColor;padding-bottom:3px}
 </style>
 
-<style>html{scroll-behavior:smooth}@media (max-width:800px){.bg-beans,.bg-farm,.bg-cup{background-attachment:scroll}}</style>
+<style>html{scroll-behavior:smooth}@media (max-width:800px){.bg-beans,.bg-farm,.bg-cup{background-attachment:scroll}}.pr{height:420vh;position:relative;background:#0f0906}
+.pr-stage{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.pr-bg{position:absolute;inset:-4%;background:linear-gradient(180deg,rgba(15,9,6,.9),rgba(15,9,6,.55) 45%,rgba(15,9,6,.95)),url(scene.jpg) center/cover;opacity:var(--bgo,0);transform:scale(calc(1.15 - var(--bgo,0)*.15))}
+.pr-kicker{position:absolute;top:12vh;left:0;right:0;text-align:center;margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:26px;color:#c99a62;opacity:var(--ko,1)}
+.pr-drop{position:absolute;left:50%;top:0;width:64px;height:86px;margin-left:-32px;will-change:transform;filter:drop-shadow(0 18px 22px rgba(0,0,0,.6))}
+.pr-drop svg,.pr-burst svg{width:100%;height:100%;display:block}
+.pr-burst{position:absolute;left:50%;top:50%;width:0;height:0}
+.pr-burst span{position:absolute;width:22px;height:30px;margin:-15px 0 0 -11px;will-change:transform,opacity}
+.pr-bag{position:absolute;left:50%;top:50%;width:min(36vh,300px);aspect-ratio:534 / 974;transform:translate(-50%,-50%)}
+.pr-bag i{position:absolute;left:0;right:0;background:url(bag.webp) no-repeat;background-size:100% auto;will-change:transform,opacity}
+.pr-shine{position:absolute;inset:0;pointer-events:none;-webkit-mask:url(bag.webp) center/100% 100%;mask:url(bag.webp) center/100% 100%;background:linear-gradient(105deg,transparent 35%,rgba(255,250,235,.55) 50%,transparent 65%) no-repeat;background-size:250% 100%;background-position:var(--sx,150%) 0;z-index:5}
+.pr-copy{position:absolute;right:max(4vw,calc(50% - 600px));top:50%;transform:translateY(-50%);max-width:320px;opacity:var(--co,0)}
+.pr-q{margin:0;font-family:'Cormorant Garamond',serif;font-size:clamp(30px,3.4vw,48px);line-height:1.05;color:#f3e6cf}
+.pr-a{margin:4px 0 0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(34px,4vw,58px);line-height:1.05;color:#e2c49a}
+.pr-spec{list-style:none;margin:26px 0 0;padding:0;color:#cdbba2;font-size:16px}
+.pr-spec li{padding:9px 0;border-top:1px solid rgba(226,196,154,.18)}
+.pr-hint{position:absolute;bottom:5vh;left:0;right:0;text-align:center;margin:0;font-size:14px;color:#8a7663;opacity:var(--ko,1)}
+@media (max-width:860px){.pr-copy{right:auto;left:0;width:100%;max-width:none;top:auto;bottom:6vh;transform:none;text-align:center;padding:0 24px}.pr-spec{display:none}.pr-bag{top:44%}}
+@media (prefers-reduced-motion:reduce){.pr{height:auto}.pr-stage{position:relative}}
+</style>
 </head><body>
 
 <div style="width:100%;background:#0f0906;color:#eadcc6;font-family:'Jost',sans-serif;font-weight:300;font-size:17px;line-height:1.7">
@@ -35,7 +54,7 @@ input::placeholder{color:#8a7663}
       <span style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:500">Cousins Coffee</span>
     </a>
     <nav style="display:flex;flex-wrap:wrap;gap:32px;font-size:15px;font-weight:400">
-      <a href="#sobre" style="color:#d8c7ae">Nossa história</a><a href="#jornada" style="color:#d8c7ae">Do grão à xícara</a><a href="#compromisso" style="color:#d8c7ae">Compromisso</a><a href="#lista" class="ul">Lista de abertura</a>
+      <a href="#sobre" style="color:#d8c7ae">Nossa história</a><a href="#produto" style="color:#d8c7ae">O café</a><a href="#jornada" style="color:#d8c7ae">Do grão à xícara</a><a href="#compromisso" style="color:#d8c7ae">Compromisso</a><a href="#lista" class="ul">Lista de abertura</a>
     </nav>
   </header>
   <div style="flex:1;width:100%;max-width:1280px;margin:0 auto;padding:60px 32px 120px;display:flex;align-items:center">
@@ -48,6 +67,27 @@ input::placeholder{color:#8a7663}
         <a href="#sobre" class="ul" style="font-size:16px;font-weight:400">Conheça a nossa história</a>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- PRODUTO: grão que vira pacote -->
+<section id="produto" class="pr">
+  <div class="pr-stage">
+    <div class="pr-bg"></div>
+    <p class="pr-kicker">Do grão ao pacote</p>
+    <div class="pr-drop" aria-hidden="true">
+      <svg viewBox="0 0 60 80"><defs><radialGradient id="bg1" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#8a5532"/><stop offset=".55" stop-color="#4a2714"/><stop offset="1" stop-color="#1f0e06"/></radialGradient></defs><ellipse cx="30" cy="40" rx="26" ry="36" fill="url(#bg1)"/><path d="M30 6c-9 14 9 22 0 34s9 22 0 34" fill="none" stroke="#160903" stroke-width="3.2" stroke-linecap="round"/><ellipse cx="20" cy="24" rx="5" ry="10" fill="#fff" opacity=".12"/></svg>
+    </div>
+    <div class="pr-burst" aria-hidden="true"></div>
+    <div class="pr-bag" role="img" aria-label="Pacote Cousins Coffee Tradicional, 100% arábica, torra média, 500 g">
+      <div class="pr-shine"></div>
+    </div>
+    <div class="pr-copy">
+      <p class="pr-q">Qualidade premium?</p>
+      <p class="pr-a">É Cousins Coffee.</p>
+      <ul class="pr-spec"><li>Tradicional</li><li>100% arábica</li><li>Torra média</li><li>Torrado e moído · 500 g</li></ul>
+    </div>
+    <p class="pr-hint">Role para ver</p>
   </div>
 </section>
 
@@ -216,4 +256,47 @@ input::placeholder{color:#8a7663}
   </div>
 </footer>
 </div>
+<script>
+(function(){
+  var sec=document.getElementById('produto');if(!sec)return;
+  var st=sec.querySelector('.pr-stage'),drop=sec.querySelector('.pr-drop'),burst=sec.querySelector('.pr-burst'),bag=sec.querySelector('.pr-bag');
+  var beanSvg=drop.innerHTML.replace('id="bg1"','id="bgX"').replace('url(#bg1)','url(#bgX)');
+  var N=14,parts=[],strips=[],S=12;
+  function rnd(a,b){return a+Math.random()*(b-a)}
+  for(var i=0;i<N;i++){var s=document.createElement('span');s.innerHTML=i?beanSvg.replace(/bgX/g,'bgX'):beanSvg;burst.appendChild(s);
+    var ang=i/N*Math.PI*2+rnd(-.2,.2);parts.push({el:s,dx:Math.cos(ang)*rnd(160,340),dy:Math.sin(ang)*rnd(120,280),r:rnd(-360,360),sc:rnd(.5,1)});}
+  for(var j=0;j<S;j++){var el=document.createElement('i');var h=100/S;el.style.top=(j*h)+'%';el.style.height=(h+.3)+'%';el.style.backgroundPosition='0 '+(j/(S-1)*100)+'%';
+    bag.insertBefore(el,bag.firstChild);var side=j%2?1:-1;strips.push({el:el,dx:side*rnd(260,520),dy:rnd(-260,260),r:side*rnd(15,70),d:j/S*.25});}
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function cl(x){return x<0?0:x>1?1:x}
+  function seg(p,a,b){return cl((p-a)/(b-a))}
+  function eo(t){return 1-Math.pow(1-t,3)}
+  function ei(t){return t*t}
+  function frame(){
+    var r=sec.getBoundingClientRect(),vh=window.innerHeight;
+    var p=reduce?1:cl(-r.top/(r.height-vh));
+    // 1. grão cai (0 → .3)
+    var f=seg(p,0,.3),y=ei(f)*(vh*.5+43)-90;
+    var dropVis=p<.32;
+    drop.style.opacity=dropVis?1:0;
+    drop.style.transform='translateY('+y+'px) rotate('+(f*540)+'deg) scale('+(1+f*.6)+')';
+    // 2. explode em grãos (.3 → .5)
+    var b=seg(p,.29,.5);
+    parts.forEach(function(q){var t=eo(b);q.el.style.opacity=(b>0&&b<1)?(1-b*.9):0;
+      q.el.style.transform='translate('+(q.dx*t)+'px,'+(q.dy*t+ei(b)*120)+'px) rotate('+(q.r*t)+'deg) scale('+q.sc+')';});
+    // 3. pacote se monta (.38 → .78)
+    strips.forEach(function(s){var t=eo(seg(p,.38+s.d,.62+s.d));
+      s.el.style.opacity=t>0?Math.min(1,t*2.5):0;
+      s.el.style.transform='translate('+(s.dx*(1-t))+'px,'+(s.dy*(1-t))+'px) rotate('+(s.r*(1-t))+'deg) scale('+(.6+.4*t)+')';});
+    // 4. brilho, cenário e texto (.8 → 1)
+    st.style.setProperty('--bgo',seg(p,.55,.9));
+    st.style.setProperty('--sx',(150-seg(p,.84,.97)*200)+'%');
+    st.style.setProperty('--co',seg(p,.86,.97));
+    st.style.setProperty('--ko',1-seg(p,.1,.25));
+  }
+  var tick=false;
+  window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(function(){frame();tick=false})}},{passive:true});
+  window.addEventListener('resize',frame);frame();
+})();
+</script>
 </body></html>
