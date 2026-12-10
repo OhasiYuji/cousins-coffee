@@ -289,9 +289,9 @@ input::placeholder{color:#8a7663}
     var f=seg(p,.25,.8), fade=1-seg(p,.72,.8);
     var lv=eio(seg(p,.27,.8));
     st.style.setProperty('--lv',(lv*108).toFixed(2)+'%');
-    var surface=mouth+br.height*(1-lv)*.94;
+    var surface=mouth+br.height*.03;
     flow.forEach(function(q){
-      var t=(f*5+q.off)%1, y=-60+t*t*(surface+60), x=q.x*bw*.18*(t);
+      var t=(f*5+q.off)%1, y=-60+t*t*(surface+60), x=q.x*bw*.12*t*t;
       var vis=f>0&&fade>0&&f*5>q.off;
       q.el.style.opacity=vis?(Math.min(1,t*6)*fade*(t>.92?(1-t)/.08:1)).toFixed(3):0;
       q.el.style.transform='translate('+x+'px,'+y+'px) rotate('+(q.r0+t*q.spin)+'deg)';
