@@ -25,14 +25,14 @@ input::placeholder{color:#8a7663}
 .hero-in>*{animation:hIn 1.2s cubic-bezier(.2,.7,.2,1) both}.hero-in>*:nth-child(2){animation-delay:.12s}.hero-in>*:nth-child(3){animation-delay:.24s}.hero-in>*:nth-child(4){animation-delay:.36s}
 @keyframes hIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.hero-in>*{animation:none}.rv{opacity:1;transform:none;transition:none}}
-.h2s{position:relative;min-height:max(760px,100vh);display:flex;flex-wrap:wrap;background:#0f0906;overflow:hidden}
-.h2-txt{flex:1 1 560px;min-width:0;display:flex;flex-direction:column;justify-content:center;padding:150px 6vw 90px max(32px,calc((100vw - 1280px)/2 + 32px));position:relative;z-index:2}
-.h2-img{flex:1 1 480px;min-width:0;position:relative;min-height:560px;overflow:hidden}
-.h2-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:35% 60%;animation:kb 14s cubic-bezier(.2,.6,.2,1) both}
-.h2-img::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(15,9,6,.85),rgba(15,9,6,0) 20%),linear-gradient(90deg,#0f0906 0%,rgba(15,9,6,0) 26%),linear-gradient(0deg,rgba(15,9,6,.55),transparent 30%)}
+.h2s{position:relative;min-height:max(720px,100vh);display:flex;align-items:center;background:#0f0906;overflow:hidden}
+.h2-img{position:absolute;inset:0;overflow:hidden}
+.h2-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 64%;animation:kb 16s cubic-bezier(.2,.6,.2,1) both}
+.h2-img::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(15,9,6,.8),rgba(15,9,6,0) 22%),linear-gradient(90deg,rgba(15,9,6,.96) 0%,rgba(15,9,6,.82) 32%,rgba(15,9,6,.2) 62%,rgba(15,9,6,0) 80%),linear-gradient(0deg,#0f0906,rgba(15,9,6,0) 26%)}
+.h2-txt{position:relative;z-index:2;width:100%;max-width:1280px;margin:0 auto;padding:150px 32px 110px}
 .h2-head{position:absolute;top:0;left:0;right:0;z-index:5}
 @keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
-@media (max-width:1040px){.h2-txt{padding:130px 28px 50px}.h2-img{min-height:70vh}.h2-img::before{background:linear-gradient(180deg,#0f0906 0%,rgba(15,9,6,0) 22%)}}
+@media (max-width:860px){.h2-img img{object-position:70% 60%}.h2-img::before{background:linear-gradient(180deg,rgba(15,9,6,.85),rgba(15,9,6,.55) 50%,#0f0906)}}
 @media (prefers-reduced-motion:reduce){.h2-img img{animation:none}}
 </style>
 
@@ -43,6 +43,7 @@ input::placeholder{color:#8a7663}
 
 <!-- HERO -->
 <section id="topo" class="h2s grain">
+  <div class="h2-img"><img src="hero-full.jpg" alt="Xícara de café fumegante ao lado de um saco de grãos"></div>
   <header class="h2-head" style="width:100%;max-width:1280px;margin:0 auto;left:0;right:0;padding:28px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px">
     <a href="#topo" style="display:flex;align-items:center;gap:14px;color:#f3e6cf">
       <img src="logo.png" alt="Cousins Coffee" style="width:54px;height:54px">
@@ -63,7 +64,6 @@ input::placeholder{color:#8a7663}
       </div>
     </div>
   </div>
-  <div class="h2-img"><img src="hero-cup.jpg" alt="Xícara de café fumegante ao lado de um saco de grãos"></div>
 </section>
 
 
