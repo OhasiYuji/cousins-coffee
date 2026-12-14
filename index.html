@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cousins Coffee — Em breve</title><meta name="description" content="Cousins Coffee: chegou o sabor que faltava. Mais que café, é experiência.">
+<title>Cousins Coffee — Café 100% arábica de Manhuaçu, MG</title><meta name="description" content="Cousins Coffee: chegou o sabor que faltava. Mais que café, é experiência.">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
@@ -34,6 +34,9 @@ input::placeholder{color:#8a7663}
 @keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
 @media (max-width:860px){.h2s{flex-direction:column;align-items:stretch}.h2-head{position:relative}.h2-head nav{display:none!important}.h2-txt{padding:24px 24px 72px}.h2-img img{object-position:70% 60%}.h2-img::before{background:linear-gradient(180deg,rgba(15,9,6,.85),rgba(15,9,6,.55) 50%,#0f0906)}}
 @media (prefers-reduced-motion:reduce){.h2-img img{animation:none}}
+.wa{white-space:nowrap}
+@media (max-width:860px){section:not(.h2s)>div{padding-top:84px!important;padding-bottom:84px!important;gap:44px!important}.glass{padding:28px 24px!important}#contato .lift{padding:32px 24px!important}#compromisso .glass{padding:4px 24px!important}footer>div{gap:18px!important}}
+@media (max-width:1024px),(hover:none){.bg-beans,.bg-farm,.bg-cup{background-attachment:scroll!important}}
 </style>
 
 <style>html{scroll-behavior:smooth}@media (max-width:800px){.bg-beans,.bg-farm,.bg-cup{background-attachment:scroll}}</style>
@@ -50,7 +53,7 @@ input::placeholder{color:#8a7663}
       <span style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:300">Cousins Coffee</span>
     </a>
     <nav style="display:flex;flex-wrap:wrap;gap:32px;font-size:15px;font-weight:300">
-      <a href="#sobre" style="color:#d8c7ae">Nossa história</a><a href="#tradicional" style="color:#d8c7ae">O café</a><a href="#jornada" style="color:#d8c7ae">Do grão à xícara</a><a href="#compromisso" style="color:#d8c7ae">Compromisso</a><a href="#lista" class="ul">Lista de abertura</a>
+      <a href="#sobre" style="color:#d8c7ae">Nossa história</a><a href="#tradicional" style="color:#d8c7ae">O café</a><a href="#jornada" style="color:#d8c7ae">Do grão à xícara</a><a href="#compromisso" style="color:#d8c7ae">Compromisso</a><a href="#contato" class="ul">Contato</a>
     </nav>
   </header>
   <div class="h2-txt">
@@ -59,7 +62,7 @@ input::placeholder{color:#8a7663}
       <h1 style="margin:14px 0 0;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(58px,7vw,108px);line-height:.95;color:#f6ead6;letter-spacing:-1.5px">Chegou o sabor <em style="font-weight:300;color:#e2c49a">que faltava.</em></h1>
       <p style="margin:34px 0 0;font-size:20px;line-height:1.65;color:#d8c7ae;max-width:440px">Mais que café, é experiência. É pausa. É energia. É o seu momento.</p>
       <div style="margin-top:46px;display:flex;flex-wrap:wrap;align-items:center;gap:32px">
-        <a href="#lista" style="background:#e9d6b6;color:#1b120c;padding:17px 34px;border-radius:2px;font-weight:400;font-size:16px;min-height:52px;display:inline-flex;align-items:center">Quero provar primeiro</a>
+        <a href="#contato" style="background:#e9d6b6;color:#1b120c;padding:17px 34px;border-radius:2px;font-weight:400;font-size:16px;min-height:52px;display:inline-flex;align-items:center">Fale com a gente</a>
         <a href="#sobre" class="ul" style="font-size:16px;font-weight:400">Conheça a nossa história</a>
       </div>
     </div>
@@ -88,7 +91,7 @@ input::placeholder{color:#8a7663}
       </dl>
       <div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:28px;align-items:center">
         <a href="https://wa.me/5533988440935?text=Ol%C3%A1!%20Quero%20o%20Cousins%20Coffee%20Tradicional%20500%20g." style="background:#1b120c;color:#f3e6cf;padding:17px 32px;border-radius:2px;font-weight:400;font-size:16px;min-height:52px;display:inline-flex;align-items:center">Pedir pelo WhatsApp</a>
-        <span style="color:#5a4334;font-size:15px">ou fale com <a href="https://wa.me/553182771571" class="ul" style="color:#7a2422">+55 31 8277-1571</a></span>
+        <span style="color:#5a4334;font-size:15px">ou fale com <a class="wa" href="https://wa.me/553182771571" class="ul" style="color:#7a2422">+55 31 8277-1571</a></span>
       </div>
     </div>
   </div>
@@ -117,7 +120,7 @@ input::placeholder{color:#8a7663}
     </div>
     <div style="flex:1 1 480px;min-width:0">
       <p style="margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:22px;color:#8a5a2b">Do grão à xícara</p>
-      <h2 style="margin:10px 0 48px;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(44px,5vw,70px);line-height:1.02;color:#1b120c">Respeitamos a terra e o tempo de cada colheita.</h2>
+      <h2 style="margin:10px 0 48px;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(44px,5vw,70px);line-height:1.02;color:#1b120c">Cinco etapas, um só cuidado.</h2>
       
         <div style="display:flex;gap:26px;padding:24px 0;border-top:1px solid #d3c2a8">
           <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:26px;line-height:1.2;color:#8a5a2b;min-width:34px">i.</span>
@@ -169,33 +172,33 @@ input::placeholder{color:#8a7663}
     <div style="max-width:720px">
       <p style="margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:22px;color:#e2b27a">Nosso compromisso</p>
       <h2 style="margin:10px 0 0;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(48px,6vw,86px);line-height:1;color:#f6ead6">O que nosso café vai <em style="font-weight:300;color:#e2c49a">sempre oferecer.</em></h2>
-      <p style="margin:24px 0 0;color:#d8c7ae;max-width:480px">Mais que café, entregamos experiências. Em cada detalhe, o nosso compromisso é com você.</p>
+      <p style="margin:24px 0 0;color:#d8c7ae;max-width:480px">Em cada detalhe, o nosso compromisso é com você.</p>
     </div>
-    <div class="glass lift" style="margin-top:72px;padding:20px 48px;border:1px solid rgba(226,196,154,.18);border-radius:3px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));column-gap:64px">
+    <div class="glass lift" style="margin-top:72px;padding:20px 48px;border:1px solid rgba(226,196,154,.18);border-radius:3px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));column-gap:36px">
       
         <div style="padding:28px 0;border-bottom:1px solid rgba(226,196,154,.16)">
-          <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:30px;line-height:1.15;color:#f3e6cf">Qualidade em cada grão</h3>
+          <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:26px;line-height:1.15;color:#f3e6cf">Qualidade em cada grão</h3>
           <p style="margin:8px 0 0;color:#cdbba2;font-size:16px">Selecionamos os melhores grãos para garantir sabor, frescor e excelência em cada xícara.</p>
         </div>
       
         <div style="padding:28px 0;border-bottom:1px solid rgba(226,196,154,.16)">
-          <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:30px;line-height:1.15;color:#f3e6cf">Sabor incomparável</h3>
+          <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:26px;line-height:1.15;color:#f3e6cf">Sabor incomparável</h3>
           <p style="margin:8px 0 0;color:#cdbba2;font-size:16px">Receitas pensadas para realçar o melhor do café, do aroma ao último gole.</p>
         </div>
       
         <div style="padding:28px 0;border-bottom:1px solid rgba(226,196,154,.16)">
-          <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:30px;line-height:1.15;color:#f3e6cf">Feito com propósito</h3>
+          <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:26px;line-height:1.15;color:#f3e6cf">Feito com propósito</h3>
           <p style="margin:8px 0 0;color:#cdbba2;font-size:16px">Cada detalhe importa. Do grão à xícara, tudo é feito com paixão e dedicação.</p>
         </div>
       
         <div style="padding:28px 0;border-bottom:1px solid rgba(226,196,154,.16)">
-          <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:30px;line-height:1.15;color:#f3e6cf">Sustentabilidade que respeita</h3>
+          <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:26px;line-height:1.15;color:#f3e6cf">Sustentabilidade que respeita</h3>
           <p style="margin:8px 0 0;color:#cdbba2;font-size:16px">Compromisso com o meio ambiente e com o futuro do café que amamos.</p>
         </div>
       
         <div style="padding:28px 0;border-bottom:1px solid rgba(226,196,154,.16)">
-          <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:30px;line-height:1.15;color:#f3e6cf">Conexão que fica</h3>
-          <p style="margin:8px 0 0;color:#cdbba2;font-size:16px">Mais que café, construímos momentos e criamos lembranças.</p>
+          <h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:26px;line-height:1.15;color:#f3e6cf">Conexão que fica</h3>
+          <p style="margin:8px 0 0;color:#cdbba2;font-size:16px">Construímos momentos e criamos lembranças.</p>
         </div>
       
     </div>
@@ -213,31 +216,19 @@ input::placeholder{color:#8a7663}
 </section>
 
 <!-- LISTA -->
-<section id="lista" class="paper grain" style="color:#1b120c">
+<section id="contato" class="paper grain" style="color:#1b120c">
   <div style="max-width:1280px;margin:0 auto;padding:150px 32px;display:flex;flex-wrap:wrap;gap:72px;align-items:center">
     <div style="flex:1 1 460px;min-width:0">
       <p style="margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:22px;color:#8a5a2b">Em breve</p>
       <h2 style="margin:10px 0 0;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(54px,6.5vw,96px);line-height:.98">Uma nova história <em style="font-weight:300;color:#8a5a2b">começa agora.</em></h2>
-      <p style="margin:26px 0 0;color:#5a4334;max-width:440px">Deixe seu contato e seja um dos primeiros a provar. Avisamos a data de abertura antes de todo mundo.</p>
-      <p style="margin:30px 0 0;color:#5a4334;font-size:16px">Prefere conversar? Chame no WhatsApp: <a href="https://wa.me/5533988440935" style="color:#7a2422" class="ul">+55 33 98844-0935</a> ou <a href="https://wa.me/553182771571" style="color:#7a2422" class="ul">+55 31 8277-1571</a></p>
+      <p style="margin:26px 0 0;color:#5a4334;max-width:440px">Quer ser um dos primeiros a provar, fazer um pedido ou levar o Cousins Coffee para o seu negócio? Fale direto com a gente.</p>
     </div>
     <div class="lift" style="flex:1 1 420px;min-width:0;background:#1b120c;color:#eadcc6;border-radius:3px;padding:48px">
-      <div id="f">
-        <form onsubmit="event.preventDefault();document.getElementById('f').hidden=true;document.getElementById('ok').hidden=false" style="display:flex;flex-direction:column;gap:10px">
-          <label for="nome" style="font-size:15px;color:#c99a62">Seu nome</label>
-          <input id="nome" type="text" placeholder="Como podemos te chamar?" style="background:transparent;border:0;border-bottom:1px solid #5a4030;color:#f3e6cf;font-family:'Cormorant Garamond',serif;font-size:24px;padding:8px 0;min-height:48px">
-          <label for="email" style="margin-top:20px;font-size:15px;color:#c99a62">E-mail</label>
-          <input id="email" type="email" placeholder="voce@email.com" style="background:transparent;border:0;border-bottom:1px solid #5a4030;color:#f3e6cf;font-family:'Cormorant Garamond',serif;font-size:24px;padding:8px 0;min-height:48px">
-          <button type="submit" style="margin-top:32px;background:#e9d6b6;color:#1b120c;border:0;border-radius:2px;padding:17px;font-family:'Jost',sans-serif;font-weight:400;font-size:16px;cursor:pointer;min-height:54px">Quero ser avisado</button>
-        </form>
-      </div>
-      <div id="ok" hidden>
-        <div style="text-align:center;padding:30px 0">
-          <img src="logo.png" alt="" aria-hidden="true" style="width:96px;height:96px">
-          <p style="margin:18px 0 0;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:36px;color:#f3e6cf">Você está na lista.</p>
-          <p style="margin:6px 0 0;color:#b9a68e">A primeira xícara tem o seu nome.</p>
-        </div>
-      </div>
+      <p style="margin:0;font-size:15px;color:#c99a62">WhatsApp e Instagram</p>
+      <a class="wa" href="https://wa.me/5533988440935?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Cousins%20Coffee." style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;border-bottom:1px solid #3a2a1f;color:#f3e6cf;font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:300;min-height:44px">+55 33 98844-0935<span aria-hidden="true" style="font-family:'Jost',sans-serif;font-size:20px;color:#c99a62">→</span></a>
+      <a class="wa" href="https://wa.me/553182771571?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Cousins%20Coffee." style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;border-bottom:1px solid #3a2a1f;color:#f3e6cf;font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:300;min-height:44px">+55 31 8277-1571<span aria-hidden="true" style="font-family:'Jost',sans-serif;font-size:20px;color:#c99a62">→</span></a>
+      <a href="https://www.instagram.com/cousinscoffeebr/" style="display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;color:#f3e6cf;font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:300;min-height:44px">@cousinscoffeebr<span aria-hidden="true" style="font-family:'Jost',sans-serif;font-size:20px;color:#c99a62">→</span></a>
+      <p style="margin:18px 0 0;font-size:14px;color:#8a7663">Manhuaçu, Minas Gerais</p>
     </div>
   </div>
 </section>
@@ -253,8 +244,8 @@ input::placeholder{color:#8a7663}
       </div>
     </div>
     <div style="display:flex;flex-wrap:wrap;gap:28px;align-items:center">
-      <a href="https://wa.me/5533988440935" style="display:inline-flex;align-items:center;gap:10px;font-size:16px;min-height:44px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2z"/></svg>+55 33 98844-0935</a>
-      <a href="https://wa.me/553182771571" style="display:inline-flex;align-items:center;gap:10px;font-size:16px;min-height:44px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2z"/></svg>+55 31 8277-1571</a>
+      <a class="wa" href="https://wa.me/5533988440935" style="display:inline-flex;align-items:center;gap:10px;font-size:16px;min-height:44px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2z"/></svg>+55 33 98844-0935</a>
+      <a class="wa" href="https://wa.me/553182771571" style="display:inline-flex;align-items:center;gap:10px;font-size:16px;min-height:44px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2z"/></svg>+55 31 8277-1571</a>
       <a href="https://www.instagram.com/cousinscoffeebr/" style="display:inline-flex;align-items:center;gap:10px;font-size:16px;min-height:44px">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>
       @cousinscoffeebr
